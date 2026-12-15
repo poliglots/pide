@@ -1143,19 +1143,6 @@
     semver "^7.8.5"
     tslib "^2.8.1"
 
-"@theia/plugin-dev@1.77.0":
-  version "1.77.0"
-  resolved "https://registry.yarnpkg.com/@theia/plugin-dev/-/plugin-dev-1.77.0.tgz#5cae707c0cf7e52831b8f61df4b59b2815d4351f"
-  integrity sha512-KsmvzCnSCb7CnA0JsAwXbxeBLi904hz+geZkJyHOLQmIK5sArluU1NKsfOT9Howch9GM0pBHK42jc/aVvnyaSA==
-  dependencies:
-    "@theia/core" "1.77.0"
-    "@theia/debug" "1.77.0"
-    "@theia/filesystem" "1.77.0"
-    "@theia/output" "1.77.0"
-    "@theia/plugin-ext" "1.77.0"
-    "@theia/workspace" "1.77.0"
-    tslib "^2.8.1"
-
 "@theia/plugin-ext-vscode@1.77.0":
   version "1.77.0"
   resolved "https://registry.yarnpkg.com/@theia/plugin-ext-vscode/-/plugin-ext-vscode-1.77.0.tgz#38962349e62db9fafaf0de690b8310da6fb48126"
