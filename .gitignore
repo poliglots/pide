@@ -1,6 +1,8 @@
 node_modules/
 lib/
 src-gen/
+plugins/*
+!plugins/.gitkeep
 
 gen-esbuild.browser.mjs
 gen-esbuild.node.mjs

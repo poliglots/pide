@@ -9,6 +9,7 @@ install:
 
 build: install
 	yarn build
+	yarn download:plugins
 
 start:
 	yarn start

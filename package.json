@@ -93,12 +93,17 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0"
   },
+  "theiaPluginsDir": "plugins",
+  "theiaPlugins": {
+    "vscode-builtin-extensions": "https://github.com/eclipse-theia/vscode-builtin-extensions/releases/download/1.108.2/vscode-builtin-extensions-1.108.2.tar.gz"
+  },
   "scripts": {
     "clean": "theia clean && rimraf node_modules",
     "build": "yarn -s rebuild && theia build --app-target=\"browser\" --mode development",
     "build:prod": "yarn -s rebuild && theia  build --app-target=\"browser\"",
     "rebuild": "theia rebuild:browser --cacheRoot ../..",
     "start": "theia start --plugins=local-dir:./plugins",
+    "download:plugins": "theia download:plugins",
     "watch": "concurrently --kill-others -n tsc,build -c red,yellow \"tsc -b -w --preserveWatchOutput\" \"yarn -s watch:bundle\"",
     "update:theia": "ts-node ../../scripts/update-theia-version.ts",
     "update:next": "ts-node ../../scripts/update-theia-version.ts next"
